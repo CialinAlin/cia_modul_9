@@ -1,0 +1,31 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+}
+p{
+    text-align: justify;
+}
+#box{
+    width: 1000px;
+    height: auto;
+    margin: auto;
+}23
+#header{
+    background-color: aliceblue;
+    padding: 20px;
+}
+#menubar{
+    background-color: azure;
+    margin: auto;
+}
+.textmenu{
+    text-decoration: none;
+}
+#konten{
+    padding: 20px;
+}
+#footer{
+    background-color: aquamarine;
+    padding: 20px;
+}
